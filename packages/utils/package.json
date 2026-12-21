@@ -63,7 +63,7 @@
     "portfinder": "1.0.28",
     "resolve": "1.17.0",
     "rimraf": "3.0.2",
-    "semver": "7.3.2",
+    "semver": "7.8.6",
     "signale": "1.4.0",
     "yargs": "15.4.1",
     "yargs-parser": "18.1.3"
