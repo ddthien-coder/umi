@@ -24,6 +24,6 @@
     "access": "public"
   },
   "dependencies": {
-    "@umijs/utils": "3.2.19"
+    "@umijs/utils": "4.6.64"
   }
 }
