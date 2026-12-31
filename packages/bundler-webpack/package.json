@@ -33,7 +33,7 @@
     "@types/webpack-dev-middleware": "3.7.1",
     "@umijs/bundler-utils": "3.2.19",
     "@umijs/types": "3.2.19",
-    "@umijs/utils": "3.2.19",
+    "@umijs/utils": "4.6.64",
     "babel-loader": "8.1.0",
     "copy-webpack-plugin": "5.1.1",
     "css-loader": "3.6.0",
